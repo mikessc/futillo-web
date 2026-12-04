@@ -12,7 +12,7 @@ Todo está en `index.html`. Use **Buscar y reemplazar** (Ctrl+H) en todo el arch
 
 **Horario** — en el footer, busque `Lunes a domingo` y cámbielo ahí mismo.
 
-**Reservas** — los 3 botones de reservar apuntan a futcinco.com. Si cambia el link, busque `futcinco.com/book` y reemplácelo.
+**Reservas** — los 3 botones de reservar apuntan a Play to Win. Si cambia el link, busque `playtowincr.com/reservar` y reemplácelo.
 
 **Waze** — en el footer, busque `waze.com/ul?q=Futillo`. Lo más exacto es usar coordenadas:
 abra Futillo en Waze → Compartir → copiar link, o use
