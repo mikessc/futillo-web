@@ -30,3 +30,7 @@ En la sección "En vivo", reemplace el bloque `<div class="live__screen">…</di
 ## Imágenes
 
 Van en `assets/`, con los mismos nombres que usa `index.html`. Si cambia una foto, mantenga el nombre del archivo.
+
+## Google Analytics
+
+El ID (`G-08QBKZS7Q0`) está al inicio de `index.html`. Además de las visitas, se registran los clics `reservar`, `whatsapp` y `como_llegar`. Dependen del dominio del link: si cambia el sitio de reservas o de mapas, actualice también la lista `EVENTOS` en el script de `index.html`.

@@ -416,6 +416,19 @@
     if (e.matches) setOpen(false);
   });
 
+  // Eventos de Google Analytics. ubicacion = id de la sección; enlace = sitio al que lleva
+  var EVENTOS = {
+    'app.playtowincr.com': 'reservar',
+    'wa.me': 'whatsapp',
+    'www.waze.com': 'como_llegar',
+    'maps.app.goo.gl': 'como_llegar'
+  };
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a');
+    var evento = a && EVENTOS[a.hostname];
+    if (evento) gtag('event', evento, { ubicacion: a.closest('[id]').id, enlace: a.hostname });
+  });
+
   // 4. Aparición suave al hacer scroll (en grillas, en cascada)
   if ('IntersectionObserver' in window) {
     var revealIO = new IntersectionObserver(function (entries) {
