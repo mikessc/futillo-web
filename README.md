@@ -21,6 +21,8 @@ abra Futillo en Waze → Compartir → copiar link, o use
 https://www.waze.com/ul?ll=LATITUD,LONGITUD&navigate=yes
 ```
 
+**Google Maps** — en el footer, busque `google.com/maps`. Si Futillo está registrado en Google Maps, ábralo ahí → Compartir → copiar link y péguelo en lugar del actual.
+
 ## Transmisión en vivo
 
 En la sección "En vivo", reemplace el bloque `<div class="live__screen">…</div>` por el `<iframe>` que da YouTube (Compartir → Insertar) cuando haya transmisión.

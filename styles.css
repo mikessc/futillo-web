@@ -466,6 +466,8 @@ svg .fill { fill: currentColor; }
 .footer__col > a { text-decoration: none; font-size: 16px; font-weight: 700; padding: 8px 0; }
 .icon-row { display: flex; align-items: flex-start; gap: 10px; font-size: 16px; line-height: 1.5; padding: 8px 0; }
 .icon-row svg { width: 18px; height: 18px; flex: 0 0 auto; margin-top: 3px; }
+.footer__hours { font-size: 16px; line-height: 1.5; padding: 8px 0; }
+.footer__hours strong { display: block; font-weight: 700; color: #fff; }
 .footer__waze { margin-top: 6px; font-size: 15px; font-weight: 800; text-decoration: underline; text-underline-offset: 4px; }
 
 .footer__bar { background: var(--noche); }
