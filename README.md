@@ -14,14 +14,14 @@ Todo está en `index.html`. Use **Buscar y reemplazar** (Ctrl+H) en todo el arch
 
 **Reservas** — los 3 botones de reservar apuntan a Play to Win. Si cambia el link, busque `playtowincr.com/reservar` y reemplácelo.
 
-**Waze** — en el footer, busque `waze.com/ul?q=Futillo`. Lo más exacto es usar coordenadas:
-abra Futillo en Waze → Compartir → copiar link, o use
+**Waze** — en el footer, busque `waze.com/ul?ll=` (usa las coordenadas de la cancha). Para cambiarlas,
+copie las de Google Maps (mantener presionado el pin) y use
 
 ```
 https://www.waze.com/ul?ll=LATITUD,LONGITUD&navigate=yes
 ```
 
-**Google Maps** — en el footer, busque `google.com/maps`. Si Futillo está registrado en Google Maps, ábralo ahí → Compartir → copiar link y péguelo en lugar del actual.
+**Google Maps** — en el footer, busque `maps.app.goo.gl` y reemplace el link (en Google Maps: Compartir → Copiar vínculo).
 
 ## Transmisión en vivo
 
