@@ -10,7 +10,7 @@ Todo está en `index.html`. Use **Buscar y reemplazar** (Ctrl+H) en todo el arch
 
 **Redes** — Instagram, Facebook y YouTube aparecen dos veces (redes flotantes y footer), y YouTube también en "En vivo". Para cambiar uno, busque su dirección actual y reemplácela.
 
-**Horario** — en el footer, busque `Lunes a domingo` y cámbielo ahí mismo.
+**Horario** — en el footer, busque `Lunes a viernes` y cámbielo ahí mismo.
 
 **Reservas** — los 3 botones de reservar apuntan a Play to Win. Si cambia el link, busque `playtowincr.com/reservar` y reemplácelo.
 
